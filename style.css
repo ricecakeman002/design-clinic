@@ -838,3 +838,10 @@ body.workspace.creative{--mist:#ccf2df;--tint:#f4fbf5}
  .gate .gateLogo{left:14px;transform:none}
 }
 @media print{.langSwitch{display:none}}
+
+@media(max-width:650px){
+ .caseStudy>.story:last-child{display:flex;flex-direction:column-reverse;gap:12px;text-align:center;padding:32px 0;border-bottom:0;margin-bottom:0}
+ .caseStudy>.story:last-child>div{display:flex;flex-direction:column;align-items:center;gap:16px;max-width:100%}
+ .caseStudy>.story:last-child h3{margin:0;text-wrap:balance;line-break:strict}
+ .caseStudy>.story:last-child .pup{margin:0}
+}
