@@ -1,0 +1,75 @@
+:root{--red:#da352e;--rust:#b92b23;--pink:#fff6ec;--ink:#432922;--line:#efdfd5;--butter:#ffdc81;--paper:#fff9f0}
+body,header,footer{background:var(--paper);color:var(--ink)}
+.roleBar .brand small{display:block;font-size:9px;letter-spacing:.13em}
+.roleBar [hidden]{display:none!important}
+.invitation,.coach{--red:#da352e}
+
+.quiz .formBody .choice:last-child:nth-child(even){grid-column:auto}
+.quiz .choice{color:var(--ink)}
+.report .diagnosis{display:contents}
+.report .diagnosis>.card{margin:28px 0;padding:32px}
+.report .diagnosis>div.grid{align-items:stretch}
+.reportPair .card{padding:24px}
+.report .reportCover img{display:block;object-fit:contain;aspect-ratio:auto;margin:0 auto 20px;max-height:360px}
+.report .jumpCare{margin:10px 0 0}
+.report .grid{--n:2}
+.report .card .card,.report .rx li{background:#fff5e8;color:var(--ink);border:0;box-shadow:none;border-radius:15px;padding:16px}
+.report .diagnosis>div.card>em:first-child{display:block;margin-bottom:14px}
+.report .diagnosis .axis{border-bottom:1px solid var(--line);padding:14px 4px}
+.report .axis strong,.report .meter button{font-weight:700;color:var(--ink)}
+.report .priorityAxis strong{color:var(--red)}
+.report .meter button:hover{text-decoration:underline}
+.report .action{display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap;margin:24px 0}
+.report .pic{width:100%;border-radius:14px;margin-bottom:12px}
+.report img.snap{aspect-ratio:auto;object-fit:contain;margin-bottom:12px}
+.report .rx,.routeDiagram ol{display:flex;list-style:none;padding:0;gap:12px}
+.report .rx li,.routeDiagram li{flex:1}
+.routeDiagram li{position:relative;font-weight:bold;text-align:center;padding:10px;background:var(--paper);border-radius:12px}
+.routeDiagram .flag{color:white;background:var(--red)}
+.routeDiagram li+li:before{content:'→';position:absolute;left:-13px;color:var(--red)}
+.report .review{overflow-wrap:anywhere}
+.measure{display:flex;align-items:center;gap:12px;margin:10px 0}
+.measure div,.colorShare{overflow:hidden;border-radius:10px;background:#ede9e0;height:16px;flex:1}
+.measure i,.colorShare i{display:block;height:100%;background:#399880}
+.measure+.measure i{background:#ed674c}
+.colorShare{display:flex;height:32px;margin:15px 0 5px}
+.care .card,.okpage .card,.okpage .axis strong,.care h1,.care h2,.care h3{color:var(--ink)}
+.care .careSteps .here,.paths .near,.topics button[aria-pressed=true]{background:var(--red);color:white}
+.care .reason{background:#fff5e8}
+.care .topics button[aria-pressed=true]{border-color:var(--red)}
+@media(max-width:760px){
+ .report .diagnosis>.card,.reportPair .card{padding:17px;margin:16px 0}
+ .reportPair .card{margin:0}
+ .report .rx{display:block}
+ .roleBar .brand small{font-size:8px}
+ .routeDiagram li{font-size:12px;padding:8px 2px}
+ .report .meter{grid-template-columns:8em 1fr 3em}
+}
+@media print{
+ .coach,.invitation,.report .action,.report .jumpCare{display:none!important}
+ .meter button{display:block!important}
+ .report .card{break-inside:auto}
+ .report .chart,.report .rx,.report .axis,.report .routeDiagram{break-inside:avoid}
+ .report .reportCover img{width:160px;margin:0}
+}
+
+.town.hero .branchScene{width:115%;max-width:none;margin-left:-8%;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 94%,transparent)}
+.town.hero h1{font-size:clamp(36px,5vw,70px)}
+.town.hero .entry{margin-bottom:8px}
+.town .eyebrow svg{vertical-align:middle}
+.branchNote{background:white;color:var(--ink)}
+.diagnosis .reportCover h2{border:0;padding:0}
+.diagnosis .reportCover img{width:100%;max-height:none;aspect-ratio:1.65;object-fit:cover}
+.report .chart .meter strong button{padding:0}
+.report .reportPair .card{margin-top:0}
+.report .rx li:nth-child(2){background:#fff5ce}
+.report .rx li:nth-child(3){background:#e2f5ef}
+.report .nextCare{background:white;border:1px solid var(--line)}
+@media(max-width:760px){
+ .town.hero .branchScene{order:-1;width:min(94%,365px);margin:0 auto 18px}
+ .town.hero h1{font-size:clamp(29px,8vw,40px)}
+ .town.hero h1 br:nth-of-type(2){display:none}
+ .quiz .trail span{width:23px;height:23px;font-size:12px}
+}
+
+@media(max-width:760px){.town.hero h1 br:first-child{display:none}.town.hero h1 br:nth-of-type(2){display:block}}

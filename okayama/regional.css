@@ -1,0 +1,50 @@
+.regional{padding:0;width:100%}
+.regional .hubTitle{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.regional .hubTitle p{margin:10px 0 0}
+.localNav,.clinicTabs,.slotRow{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0 26px}
+.localNav a{font-size:14px}
+.regional .card{min-width:0;padding:24px}
+.regional .clinicGrid{align-items:stretch;margin:22px 0}
+.regional .clinicGrid .card{display:flex;flex-direction:column;align-items:stretch}
+.regional .clinicGrid .outline{margin-top:auto;text-align:center;align-self:start}
+.regional .industryArt{margin:0 auto 18px;max-width:410px}
+.regional .workCover{margin:16px 0 8px;border-radius:16px;overflow:hidden}
+.regional .artistName h3{margin:0}
+.regional progress{display:block;width:100%;height:16px;margin-bottom:12px;accent-color:var(--red)}
+.regional .card h3{margin:8px 0}
+.regional select,.regional textarea{font:inherit;color:inherit;background:white;border:1px solid #decfc3;border-radius:12px;padding:10px;max-width:100%}
+.regional textarea{display:block;width:100%;min-height:105px}
+.regional select{width:auto}
+.regional label{display:block;margin:16px 0;font-weight:700}
+.clinicTabs button,.slot{border:1px solid var(--line);background:white;padding:12px;border-radius:16px;font-size:14px;font-weight:bold;color:var(--ink)}
+.clinicTabs button{flex:1 0 126px}
+.clinicTabs button[aria-pressed=true],.paths .localFirst{background:var(--red);color:white}
+.paths .localFirst small{color:white}
+.slot{margin-top:8px;background:#fff6eb;text-align:left}
+.slot:hover{border-color:var(--red);color:var(--red)}
+.slotRow{border-top:1px dashed #dcc1ac;padding:14px 0;margin:0;font-size:14px}
+.slotRow label{margin:0}
+.slotRow .outline{padding:8px 16px}
+.slotRow b{min-width:110px}
+.regional .slotRow small{color:var(--red)}
+@media(max-width:620px){.regional .card{padding:15px}.localNav{gap:9px}.localNav a{font-size:12px}.regional .hubTitle{gap:6px}.slotRow{gap:9px}.regional .clinicGrid{grid-template-columns:1fr}.regional .hubTitle .pup{width:64px}}
+
+
+.regional input[type=checkbox]{display:inline-block;vertical-align:middle;width:18px;height:18px;margin:0 6px 0 0;padding:0;accent-color:var(--red)}
+.regional .grid.earnings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.regional .gray{padding:18px;border-radius:16px;background:#fff4e4}
+.regional .gray:nth-child(2){background:#fff6d5}
+.regional .gray:nth-child(3){background:#def6eb}
+.regional .grid label{margin:0}
+.regional form input:not([type=checkbox]),.regional form select{display:block;width:100%;min-height:44px;margin-top:6px;padding:8px;border:1px solid var(--line);background:white;border-radius:12px;font:inherit;color:var(--ink)}
+.regional form .grid,.projection,.regional .caseControls{margin:16px 0}
+.regional .caseControls>*{margin:6px 10px 6px 0}
+.regional .memo{white-space:pre-line}
+.regional .caseControls .slot{display:block}
+.regional summary{cursor:pointer;font-weight:bold;padding:10px 0}
+.regional .snap{display:block;max-width:100%;max-height:280px;object-fit:contain}
+.regional article .btn,.regional article .outline{margin:6px}
+.regional form .btn{margin-top:12px}
+.regional .localNav{column-gap:18px}
+.regional .card h3{overflow-wrap:anywhere}
+@media(max-width:630px){.regional .grid.earnings{grid-template-columns:1fr}.regional .grid.earnings .gray{padding:10px}.regional .grid.earnings h3{display:inline;margin:0 10px}.regional form input{min-width:0}.regional select{max-width:100%}}

@@ -43,8 +43,8 @@ const footer=`<div><div class="row"><div>${brand}<p>「デザインの悩み、�
  <div class="footlinks"><a href="#about">ABOUT</a><a href="#q1">CONSULTATION</a><a href="#project">PROJECT</a><a href="#designer">DESIGNER</a><a href="#contact">CONTACT</a><a href="#faq">FAQ</a><a href="#privacy">Privacy Policy</a></div></div><hr>© 2026 DESIGN CLINIC. Conceptual Design Project.</div>`
 function render(){
  let hash=location.hash.slice(1)||'welcome',i=/^q[1-5]$/.test(hash)?Number(hash[1])-1:-1
- if(hash==='demoReport'||hash==='company'||/^edit[0-9]+$/.test(hash)||Object.hasOwn(businessLinks,hash)||i>=0||hash.startsWith('profile'))creative=false
- if(['studio','artist','addArt','preview','map','work','entries','areas','picks','portfolio'].includes(hash)||/^(piece|revise|sample|area)[0-9]+$/.test(hash))creative=true
+ if(hash==='branches'||hash==='demoReport'||hash==='company'||/^edit[0-9]+$/.test(hash)||Object.hasOwn(businessLinks,hash)||i>=0||hash.startsWith('profile'))creative=false
+ if(['branches-studio','studio','artist','addArt','preview','map','work','entries','areas','picks','portfolio'].includes(hash)||/^(piece|revise|sample|area)[0-9]+$/.test(hash))creative=true
  document.body.classList.toggle('workspace',!['home','welcome','studio'].includes(hash))
  document.body.classList.toggle('creative',creative)
  document.body.classList.toggle('choosing',hash==='welcome')
@@ -91,8 +91,11 @@ function render(){
  translateScreen()
  if(['faq','contact','privacy'].includes(hash))document.getElementById(hash).scrollIntoView()
 }
-if(location.hash)history.replaceState(null,'',location.href.split('#')[0])
-window.addEventListener('pageshow',e=>{if(e.persisted){history.replaceState(null,'','#welcome');render()}})
+// Keep public entry points shared by the regional clinic, including after reload.
+if(location.hash&&!/^#(?:welcome|home|studio|branches(?:-studio)?|designer|q1|project|portfolio|profile\d+|publish)$/.test(location.hash)){
+ history.replaceState(null,'',location.href.split('#')[0])
+}
+window.addEventListener('pageshow',e=>{if(e.persisted)render()})
 if(!restore('clinic-progress'))resetQuiz()
 chinese=get('dc-lang')==='zh'
 window.onhashchange=render

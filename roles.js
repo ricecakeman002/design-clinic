@@ -16,7 +16,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')phoneMenu(false)})
 document.addEventListener('click',e=>{if(e.target.isConnected&&(!e.target.closest('.roleBar,.tourLayer')||e.target.closest('#mobileLinks a')))phoneMenu(false)})
 function roleBar(i){
  const links=creative?creativeLinks:businessLinks
- return '<div class="roleBar">'+brand.replace('#home',creative?'#studio':'#home')+`${i>=0?'<a class="quizExit" href="#home">閉じる</a>':''}${languageButton()}<button class="mobileToggle" aria-expanded="false" aria-controls="mobileLinks" onclick="phoneMenu()">メニュー</button><div id="mobileLinks"><button class="guideAgain" onclick="phoneMenu(false);guideStart()">使い方ガイド</button><a class="switchRole" href="#welcome">⇄　${creative?'企業':'デザイナー'}の方へ</a>`+(i>=0?`<span>STEP 0${i+1} / 05　<a href="#home">閉じる</a></span>`:'<nav>'+Object.entries(links).map(([k,v])=>`<a href="#${k}">${v}</a>`).join('')+'</nav>')+'</div></div>'
+ return '<div class="roleBar">'+brand.replace('#home',creative?'#studio':'#home')+`${i>=0?'<a class="quizExit" href="#home">閉じる</a>':''}${languageButton()}<button class="mobileToggle" aria-expanded="false" aria-controls="mobileLinks" onclick="phoneMenu()">メニュー</button><div id="mobileLinks"><button class="guideAgain" onclick="phoneMenu(false);guideStart()">使い方ガイド</button><a class="switchRole" href="#welcome">⇄　${creative?'企業':'デザイナー'}の方へ</a>`+(i>=0?`<span>STEP 0${i+1} / 05　<a href="#home">閉じる</a></span>`:'<nav>'+Object.entries(links).map(([k,v])=>`<a href="#${k}">${v}</a>`).join('')+branchLink()+'</nav>')+'</div></div>'
 }
 const readDC=(k,def=[])=>JSON.parse(get('dc-'+k)||'null')||def
 const localNotice='<p class="localNotice">体験版のため、登録・応募・マッチングはこのブラウザ内でのみ確認できます。</p>'
@@ -36,7 +36,7 @@ function suggested(){
  return grid(ids.slice(0,3).map(renderProject),3)
 }
 function studioHome(){
- return `<div class="studioHero"><section><div><em>DESIGN CLINIC　/　DESIGNERS</em><h1>あなたのデザインで、<br>地域を元気に。</h1><p>岡山の白桃から、瀬戸内の島の特産品まで。<br>あなたの得意なことを、地域の力にしませんか？</p>${btn('project','プロジェクトを探す')}${btn('areas','地域から探す','link')}</div>${dogArt(4)}</section></div><section>${title('おすすめのプロジェクト','picks','おすすめを見る')}${suggested()}</section><div class="pink"><section>${grid([['areas','地域から探す',6],['portfolio','作品を登録する',5],['entries','応募状況を見る',7]].map(([k,v,n])=>`<a class="card shortcut" href="#${k}">${dogArt(n)}${v} →</a>`),3)}</section></div>`
+ return `<div class="studioHero"><section><div><em>DESIGN CLINIC　/　DESIGNERS</em><h1>あなたのデザインで、<br>地域を元気に。</h1><p>岡山の白桃から、瀬戸内の島の特産品まで。<br>あなたの得意なことを、地域の力にしませんか？</p>${btn('project','プロジェクトを探す')}${btn('areas','地域から探す','link')}</div>${dogArt(4)}</section></div><section>${title('おすすめのプロジェクト','picks','おすすめを見る')}${suggested()}</section>${branchIntro('designer')}<div class="pink"><section>${grid([['areas','地域から探す',6],['portfolio','作品を登録する',5],['entries','応募状況を見る',7]].map(([k,v,n])=>`<a class="card shortcut" href="#${k}">${dogArt(n)}${v} →</a>`),3)}</section></div>`
 }
 function areas(){
  const jobs=allJobs()
@@ -73,7 +73,7 @@ function entryList(company){
  const jobs=allJobs()
  return localNotice+(readDC('entries').map((x,j)=>card(`<b>${x.matched?'マッチング成立':liveJob(x.i)?'応募中':'募集終了'}</b><h3>${escapeText(jobs[x.i][0])}</h3><p>${escapeText(x.note)}</p>${company?applicant(x):entryTools(x,j)}${company&&!x.matched&&liveJob(x.i)?`<button class="btn" onclick="matchDC(${j})">この人に依頼する →</button>`:btn('detail'+x.i,'詳細を見る','link')}`)).join('')||'<p>まだ応募はありません。</p>')
 }
-const rolePages={
+const rolePages={ branches:branchDirectory,'branches-studio':branchDirectory,
  resume:quizGate,writing:waiting,company:()=>businessForm(-2),detail0:peachCase,
  welcome:gateway,studio:studioHome,areas:areaView,picks:()=>pageBox('おすすめのプロジェクト','<p>登録した得意分野に合う案件を優先し、新着順に紹介します。</p>'+suggested(),7),
  publish:()=>businessForm(),portfolio,artist:artistEditor,addArt:()=>pieceEditor(-1),preview:()=>publicArtist(true),map:()=>areaView(true),entries:()=>pageBox('応募管理',entryList(false)+btn('project','プロジェクトを探す'),7),

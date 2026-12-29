@@ -1,0 +1,176 @@
+body.choosing header,body.choosing footer{display:none!important}
+.gateLogo .brand small{display:block;letter-spacing:.16em;font-size:10px}
+.gate .brand img{width:54px}
+.gate .adminEntry{z-index:3}
+.studioHero section{display:flex;align-items:center;justify-content:space-between}
+.studioHero a.link{margin-left:10px}
+.referral .referTitle{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.referral .referTitle h3{font-size:clamp(21px,3vw,32px);margin:12px 0;color:var(--red)}
+.referTitle .pup{width:min(25%,145px)}
+.report .referral .action{justify-content:flex-start;margin-bottom:0}
+.deptTabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.deptTabs a{padding:8px 16px;border-radius:30px;background:white;border:1px solid var(--line);font-size:14px}
+.deptTabs a[aria-current]{background:var(--red);color:white}
+.hourLine{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:13px 0;border-top:1px dashed var(--line);font-size:14px}
+.hourLine .link{margin-left:auto}
+.deptChecks{min-width:0;border:1px solid var(--line);border-radius:18px;margin:0 0 24px;padding:14px 20px}
+.deptChecks legend{color:var(--red);font-weight:bold}
+.deptChecks label{display:inline-block;margin:8px 18px 8px 0}
+.deptChecks small{display:block}
+@media(max-width:760px){.studioHero a.link{margin-left:0}.referTitle .pup{width:72px}.referral .referTitle{gap:6px}.hourLine{gap:6px 12px}.gateLogo .brand small{font-size:8px}.deptTabs a{font-size:12px;padding:7px 10px}}
+
+
+.gate .door .okGateDog{background: url(okayama-pair.png) left center / 200% 100% no-repeat;aspect-ratio:1}
+.gate .door .denimDog{background-position:right center}
+
+.pup.okMascot{background-image:url(ok-poses.png);background-size:300% 200%;background-repeat:no-repeat}
+.guide .quizDog{width:100%;margin:32px auto 0}
+.reportCover .okMascot{width:min(300px,62vw);margin:0 auto 18px;background-color:transparent}
+.reportCover .peachReport{background:radial-gradient(closest-side,#ffe2cf,transparent)}
+@media(max-width:990px){.guide .quizDog{width:24%;margin:0}}
+@media(max-width:760px){.guide .quizDog{width:30%;margin-left:-5%}}
+@media print{.reportCover .okMascot{width:150px}}
+@media(min-width:961px){header .roleBar .brand{margin-right:0}header .roleBar .guideAgain{margin-left:auto;margin-right:0}header .roleBar .switchRole{margin-left:8px}}
+
+.okSchedule{width:100%;padding:0;display:grid;grid-template-columns:1.15fr 1fr;gap:22px;align-items:start;margin:24px 0}
+.monthBox,.dayPanel{min-width:0}
+.monthBox{background:white;border:1px solid var(--line);border-radius:24px;padding:20px;box-shadow:0 4px #f5e8d9}
+.monthBar,.monthNote{display:flex;align-items:center;gap:14px}
+.monthBar strong,.dayPanel>strong{font-size:20px}
+.monthBar button{border:1px solid var(--line);border-radius:50%;width:38px;height:38px;font-size:24px;line-height:1}
+.monthBar button:last-child{margin-left:auto;width:auto;border-radius:22px;padding:0 14px;font-size:14px}
+.monthGrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;margin:18px 0 14px}
+.monthGrid b,.monthNote{font-size:13px}
+.monthGrid b:first-child,.monthNote button{color:#bc3726}
+.monthGrid button{border-radius:12px;display:grid;align-content:center;justify-items:center;min-height:58px;font-size:16px;font-weight:bold;line-height:1.45;color:#166450;background:#dbf5e9;padding:0}
+.monthGrid small{font-size:11px;color:inherit;min-height:16px}
+.monthGrid button:disabled{color:#89837e;background:#faf8f4;opacity:1}
+.monthGrid button.isToday{box-shadow:inset 0 0 0 2px #e84b32}
+.monthGrid button:not(:disabled):hover,.monthBar button:hover{box-shadow:inset 0 0 0 2px #18654f}
+.monthGrid button[aria-pressed=true]{color:white;background:#166450}
+.monthNote{justify-content:space-between}
+.dayPanel .hourLine{gap:4px 10px;padding:10px 0}
+.dayPanel .hourLine b{font-size:14px}
+.dayPanel .artistName{margin:0 0 10px}
+@media(max-width:800px){.okSchedule{grid-template-columns:100%;gap:20px}.monthBox{padding:14px}.monthGrid{gap:3px}.monthGrid button{min-height:46px;border-radius:9px;font-size:14px}.monthBar{gap:8px}.monthBar strong{font-size:17px}.monthBar button:last-child{padding:0 9px}.monthNote{font-size:12px;gap:4px}}
+
+.okSchedule+details summary{cursor:pointer;font-weight:700;padding:12px 0}
+
+.designerDay{scroll-margin-top:124px;border-top:1px solid var(--line);margin:28px 0;padding:28px 0 0}
+.designerDay>.artistName{margin:0 0 10px}
+.scheduleLinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.scheduleLinks .outline{font-size:14px;padding:8px 16px;min-height:40px}
+.designerDay .dayPanel .hourLine:first-child{border:0;padding-top:0}
+.designerDay .dayPanel .hourLine:last-child{padding-bottom:0}
+@media(max-width:600px){.scheduleLinks .outline{font-size:12px;padding:6px 10px}.designerDay{scroll-margin-top:70px}}
+
+.okSchedule[data-owner="-1"] .monthGrid small{display:block;max-width:100%;white-space:normal;word-break:keep-all}
+.okSchedule[data-owner="-1"] .dayPanel .card{padding:16px}
+.okSchedule[data-owner="-1"] .dayPanel .card>.link{font-size:13px;margin-top:6px}
+@media(max-width:540px){
+.okSchedule[data-owner="-1"] .monthGrid small{word-spacing:40px;font-size:10px;line-height:1.25}
+.okSchedule[data-owner="-1"] .monthGrid button{min-height:54px}
+.okSchedule[data-owner="-1"] .monthNote{flex-wrap:wrap}
+}
+
+.monthSide{min-width:0}
+.deptOverview{margin:28px 0 56px}
+.deptOverview .okSchedule{border-radius:28px;overflow:hidden;align-items:stretch;gap:0;background:#fffefb;border:1px solid #eadbca;box-shadow:0 6px #eddfcf;margin-bottom:16px;grid-template-columns:1.1fr 1fr}
+.deptOverview .monthSide{padding:0 22px 26px;background:radial-gradient(#ffffff1c 1px,transparent 1.4px) 0 0/15px 15px,#115c50}
+.bookHead{display:flex;align-items:center;justify-content:space-between;padding:12px 4px 17px;color:white}
+.bookHead .pup{width:32%;max-width:138px;rotate:6deg}
+.bookHead span,.calendarHeading span,.dailyTotal{font-weight:700;letter-spacing:.12em;font-size:13px}
+.bookHead span{color:#f8da96}
+.regional .bookHead h2,.regional .calendarHeading h2{font-size:clamp(21px,2.6vw,30px);line-height:1.35;margin:6px 0}
+.regional .bookHead h2{color:white}
+.bookHead button{color:white;font-size:13px;text-decoration:underline;text-underline-offset:4px;padding:2px 0}
+.deptOverview .monthBox{position:relative;border:0;padding:24px 14px 14px;border-radius:16px;box-shadow:0 5px #ede3d4,0 9px #c4d1bc}
+.deptOverview .monthBox:before{content:"";position:absolute;top:-10px;left:10%;width:80%;height:21px;background:radial-gradient(ellipse 4px 11px,#e9bd75 80%,transparent 100%) center/12.5% 100% repeat-x;filter:drop-shadow(1px 2px 0 #59412c47)}
+.deptOverview .monthGrid button[aria-pressed=true]{background:#cc402e}
+.deptOverview .dayPanel{padding:28px 22px}
+.deptOverview .dayPanel>strong{font-size:24px}
+.dailyTotal{color:#126452;margin:5px 0 14px}
+.deptOverview .dayPanel .card{background:transparent;border:none;border-radius:0;border-top:1px dashed #d3bdab;padding:13px 0 0;box-shadow:none}
+.deptOverview .hourLine{border:none;padding:4px 0}
+.deptOverview .hourLine b{background:#e0f2ea;color:#185f50;padding:3px 10px;border-radius:8px}
+.deptOverview .dayPanel .artistName{margin:0 0 6px}
+.deptOverview .dayPanel .artistName h3{font-size:19px;margin:0}
+.deptOverview .dayPanel .artistIcon{width:46px}
+.calendarHeading{scroll-margin-top:125px}
+.calendarHeading span{color:#b63524}
+.regional .designerDay{background:white;border:1px solid #e4dacb;border-radius:24px;padding:0 24px 20px;box-shadow:0 4px #eee2d5}
+.personalHead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#e1ebf6;border-radius:24px 24px 0 0;margin:0 -24px 18px;padding:18px 24px}
+.personalHead .artistName,.personalHead .artistName h3{margin:0}
+.personalHead .artistIcon{width:72px;border:3px solid white}
+.personalHead>span{font-weight:700;font-size:14px}
+.designerDay .monthGrid button:enabled{background:#e2edf7;color:#234260}
+.designerDay .monthGrid button[aria-pressed=true]{background:#234260;color:white}
+.designerDay .monthBox{border-color:#ccdae6;box-shadow:none}
+@media(max-width:900px){
+.deptOverview .okSchedule{grid-template-columns:100%}
+.deptOverview .monthSide{padding:2px 14px 24px}
+.deptOverview .dayPanel{padding:20px 16px}
+.deptOverview .monthBox{padding:20px 10px 12px}
+.deptOverview .monthNote{flex-wrap:wrap}
+.regional .designerDay{padding:0 14px 18px}
+.personalHead{margin:0 -14px 14px;padding:16px}
+.personalHead .artistIcon{width:56px}
+.bookHead .pup{max-width:110px}
+}
+
+.specialty0{--ink:#126255;--wash:#d7f1e5;--texture:repeating-linear-gradient(135deg,transparent 0 14px,#ffffff10 14px 17px)}
+.specialty1{--ink:#a93d31;--wash:#ffe0cd;--texture:repeating-linear-gradient(90deg,#ffffff0d 0 12px,transparent 12px 24px),repeating-linear-gradient(#ffffff0d 0 12px,transparent 12px 24px)}
+.specialty2{--ink:#604477;--wash:#eee1f6;--texture:radial-gradient(circle,transparent 46%,#ffffff17 47% 49%,transparent 50%) 0 0/56px 56px}
+.specialty3{--ink:#214f91;--wash:#dae9ff;--texture:radial-gradient(#ffffff24 1.5px,transparent 1.8px) 0 0/9px 9px}
+.specialty4{--ink:#884910;--wash:#ffedbd;--texture:radial-gradient(ellipse at bottom,#ffffff12 40%,transparent 41%) 0 0/46px 29px}
+.specialty5{--ink:#204062;--wash:#cef0f7;--texture:linear-gradient(#ffffff14 1px,transparent 1px) 0 0/19px 19px,linear-gradient(90deg,#ffffff14 1px,transparent 1px) 0 0/19px 19px}
+.deptScene{display:block;aspect-ratio:3/2;width:100%;height:auto;object-fit:contain;flex:none;border-radius:18px;margin:0 auto 16px}
+.regional .deptBanner{background:var(--wash);color:var(--ink);border-radius:26px;padding:16px 4%;margin-bottom:14px}
+.deptBanner .deptScene{width:41%;margin:0;box-shadow:0 4px 12px #48211610}
+.regional .deptBanner h2{font-size:clamp(22px,3vw,32px);margin:12px 0;line-height:1.4;color:var(--ink)}
+.regional .deptBanner em,.regional .deptChoice em{color:var(--ink);font-style:normal;font-weight:bold;letter-spacing:.1em;font-size:12px}
+.deptBanner p{font-size:15px;color:#23394a}
+.regional .deptChoice h3{color:var(--ink)}
+.deptTabs a{box-shadow:inset 0 -3px var(--wash)}
+.deptTabs a[aria-current]{background:var(--ink);box-shadow:none;border-color:var(--ink)}
+.specialty .deptOverview .monthSide{background:var(--texture),var(--ink)}
+.specialty .dailyTotal,.specialty .calendarHeading span{color:var(--ink)}
+.specialty .deptOverview .hourLine b,.specialty .deptOverview .monthGrid button:enabled:not([aria-pressed=true]),.specialty .personalHead{background:var(--wash);color:var(--ink)}
+.specialty .deptOverview .monthGrid button:enabled:hover{box-shadow:inset 0 0 0 2px var(--ink)}
+.specialty .deptOverview .monthGrid button[aria-pressed=true]{background:var(--ink)}
+.specialty .bookHead span{color:#fff2c9}
+.specialty1 .deptBanner{border:2px dashed var(--ink);outline:6px solid var(--wash)}
+.specialty2 .deptBanner h2{font-family:"Yu Mincho",serif}
+.specialty3 .deptBanner{border-radius:3px;border-left:9px solid var(--ink)}
+.specialty4 .deptBanner{border-bottom-right-radius:76px}
+.specialty5 .deptBanner{border:2px solid var(--ink);border-top-width:12px;box-shadow:0 5px var(--ink)}
+@media(max-width:650px){
+.regional .deptBanner{flex-direction:column-reverse;align-items:stretch;padding:10px 16px 18px}
+.deptBanner .deptScene{width:100%;max-width:390px;margin:6px auto 12px}
+.regional .deptBanner h2{margin:4px 0;font-size:21px}
+.deptBanner p{font-size:14px}
+.specialty4 .deptBanner{border-bottom-right-radius:36px}
+}
+
+.planLayout{display:grid;grid-template-columns:1.25fr 1fr;gap:22px;align-items:start;margin:18px 0 36px}
+.planLayout .monthBox{padding:16px;box-shadow:0 4px #ede6dd}
+.planLayout .monthGrid button:enabled{background:#f5f7f8;color:#203752}
+.planLayout .monthGrid button.busy:enabled{background:#ffe9c6;color:#8c4414}
+.planLayout .monthGrid button.weekly{background:#d6f1e6;color:#135848}
+.planLayout .monthGrid button[aria-pressed=true]{background:#145f50;color:white}
+.planLayout .monthGrid button.clash{background:#ae3025;color:white}
+.planLayout .monthGrid button:disabled{background:white;color:#aaa;cursor:default}
+.planKey{display:flex;gap:12px;flex-wrap:wrap;font-size:12px}
+.planKey span:before{content:"";display:inline-block;border-radius:4px;width:12px;height:12px;vertical-align:middle;margin-right:5px;background:#145f50}
+.planKey span:nth-child(2):before{background:#ffdc9e}
+.planKey span:last-child:before{background:#abe0cd}
+.planSide{background:#fff6ea;padding:18px;border-radius:18px;min-width:0}
+.planInputs{display:grid;grid-template-columns:1.3fr 1fr;gap:10px}
+.regional .planInputs label{margin:0;min-width:0}
+.planInfo{border-top:1px dashed #d5bca0;padding-top:14px;font-size:14px;line-height:1.9}
+.planError,.planOK{margin-top:12px;padding:12px;border-radius:12px;color:#125249;background:#dff4e8;font-weight:bold}
+.planError{color:#a1271d;background:#ffded8}
+.planSubmit:disabled{opacity:.5;cursor:not-allowed}
+.planLayout+em+.deptChecks{margin-top:10px}
+@media(max-width:900px){.planLayout{grid-template-columns:100%}.planLayout .monthBox,.planSide{padding:12px}.planLayout .monthGrid button{min-height:46px}.planLayout .monthGrid{gap:2px}.planSide{font-size:14px}}
+@media(max-width:410px){.planInputs{grid-template-columns:100%}.planLayout .monthBox{padding:8px}.planLayout .monthBar{gap:6px}}

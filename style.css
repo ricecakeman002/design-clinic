@@ -845,3 +845,83 @@ body.workspace.creative{--mist:#ccf2df;--tint:#f4fbf5}
  .caseStudy>.story:last-child h3{margin:0;text-wrap:balance;line-break:strict}
  .caseStudy>.story:last-child .pup{margin:0}
 }
+
+/* Regional clinics */
+html:not([lang^=zh]) .brZh,html[lang^=zh] .brJa{display:none!important}
+#mobileLinks nav a.branchLink:last-child{grid-column:auto}
+.branchPage{padding-block:36px 80px;color:#213e59;line-height:1.75}
+.branchPage>a:first-child{font-size:14px;font-weight:bold}
+.branchPage h2{font-size:clamp(28px,4vw,42px);margin:14px 0 4px}
+.branchPage p,.branchPage h4,.branchPage dl,.branchPage dd{margin:0}
+.branchPage h3{font-size:24px;margin:36px 0 16px}
+.brOpen,.brSoon article,.brRest{display:flex;align-items:center;border-radius:26px}
+.brOpen{margin-top:24px;padding:24px 5%;background:linear-gradient(115deg,#fff1df,#ffdcd3);gap:3%;color:inherit;justify-content:space-between}
+.brOpen div{flex:1;max-width:470px}
+.brOpen i{width:46%}
+.brOpen i,.localArt{aspect-ratio:2;background:url(okayama-pair.png) center/contain no-repeat}
+.brOpen b,.brSoon b{display:inline-block;border-radius:30px;background:#ffffffba;color:#116650;padding:3px 14px;font-size:13px}
+.brOpen h3{font-size:36px;margin:6px 0;color:#b73322}
+.branchPage small{font-size:11px;letter-spacing:.16em;vertical-align:middle}
+.brOpen strong{display:inline-block;margin-top:20px;border-radius:32px;color:white;background:#cb3929;padding:11px 24px}
+.brOpen:hover strong{background:#a82a1c}
+.brSoon{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.brSoon article{background:#e6f2fa;padding:16px 4%;gap:3%}
+.brSoon article:nth-child(2){background:#f7e8f0}
+.brSoon article:nth-child(3){background:#dcf5ed}
+.brSoon i,.brRest i{display:block;width:50%;aspect-ratio:1;background:url(branches.png) left top/200% 200% no-repeat}
+.brSoon article:nth-child(2) i{background-position:right top}
+.brSoon article:nth-child(3) i{background-position:left bottom}
+.brSoon b{color:#57616c;padding:2px 12px}
+.branchPage h4{font-size:20px;margin-bottom:6px}
+.brRest{margin-top:24px;border:1px solid var(--line);padding:28px;gap:5%}
+.brRest aside{text-align:center;width:26%}
+.brRest i{background-position:right bottom;margin:auto;width:80%;max-width:190px}
+.brRest dl{flex:1;font-size:14px}
+.brRest dl div{display:flex;padding:8px 0}
+.brRest dl div+div{border-top:1px dashed #eaded2}
+.brRest dt{min-width:6em;font-weight:bold}
+@media(max-width:850px){
+ .brSoon article,.brRest{flex-direction:column;text-align:center}
+ .brSoon i{width:90%}
+ .brRest aside{width:auto}
+ .brRest dl{text-align:left;width:100%}
+}
+@media(max-width:640px){
+ .branchPage{padding-block:18px 48px}
+ .brOpen{flex-direction:column-reverse;text-align:center;padding:18px}
+ .brOpen i{width:85%}
+ .brOpen h3{font-size:28px}
+ .branchPage p{font-size:14px}
+ .brSoon{gap:6px}
+ .brSoon article{border-radius:16px;padding:12px 0}
+ .brSoon small{display:none}
+ .brSoon h4{font-size:15px}
+ .brSoon b{font-size:11px;padding:2px 8px}
+ .brRest{padding:16px}
+ .brRest dt{min-width:5em}
+}
+.brRest dd{word-break:keep-all;overflow-wrap:anywhere}
+.localFeature{border-top:2px dashed #efdfd5}
+.localCard.card{display:grid;grid-template-columns:42% 1fr;padding:0;overflow:hidden}
+.localScene{display:grid;place-items:center;background:radial-gradient(ellipse,#fffaf0,#ffe3d3)}
+.localArt{display:block;width:92%}
+.localCopy{padding:clamp(24px,3vw,46px)}
+.localCopy h3{margin:14px 0 10px;font-size:clamp(19px,1.8vw,26px);line-height:1.5}
+.localCopy p{margin:0 0 20px;line-height:1.9}
+.localFeature .localCopy .btn{margin:0}
+@media(max-width:760px){
+ .localCard.card{grid-template-columns:1fr}
+ .localScene{padding:12px}
+ .localArt{width:min(86%,360px)}
+ .localFeature .row{align-items:flex-start;flex-direction:column;gap:10px}
+ .localCopy{padding:20px}
+}
+.localCopy dl,.localCopy dd{margin:0}
+.localCopy dt{font-weight:800;font-size:18px}
+.localCopy dt+dd{margin-top:5px;font-size:15px;line-height:1.75}
+.localCopy dt:nth-of-type(2){border-top:1px dashed #e6d9cf;padding-top:15px;margin-top:15px;color:#ba3929}
+.creative .localCopy dt:nth-of-type(2){color:#136751}
+.localCopy dl+p{margin:10px 0 18px;font-size:13px;line-height:1.65;color:#675346}
+.localFeature h2{text-wrap:balance}
+.localFeature .row a{flex-shrink:0}
+.localFeature .localCopy .btn{white-space:normal;text-align:center;max-width:100%}
